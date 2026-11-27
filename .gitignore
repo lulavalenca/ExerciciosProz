@@ -1,0 +1,96 @@
+# Python - cache e arquivos compilados
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Distribuicao e pacotes
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+
+# Variaveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets/
+*.pem
+*.key
+
+# Testes, cobertura e qualidade
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.hypothesis/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Flask e bancos locais
+instance/
+*.sqlite
+*.sqlite3
+*.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs e editores
+# Mantem .vscode versionavel para compartilhar configuracoes uteis.
+.idea/
+*.sublime-workspace
+*.code-workspace
+
+# Sistema operacional
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs, temporarios e backups
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Node.js (para projetos frontend no mesmo repositorio)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Ferramentas de desenvolvimento
+.spyderproject
+.spyproject
+.ropeproject
