@@ -1,10 +1,148 @@
-<h1 align="center">Hi 👋, I'm Luiz Gonzaga de Melo Valença Filho</h1>
-<h3 align="center">Repositório de Exercícios Python - Curso Proz</h3>
+# 🐍 Estudos e Prática Python
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/luiz-valenca/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/luiz-valenca/" height="30" width="40" /></a>
+<h1 align="center">Olá! Eu sou Luiz Gonzaga de Melo Valença Filho 👋</h1>
+
+<h3 align="center">Desenvolvedor em formação | Python | Backend | DevOps | Cloud Computing</h3>
+
+<p align="center">
+  Repositório central de estudos, cursos, exercícios práticos e projetos desenvolvidos durante minha jornada de aprendizado em Python.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/luiz-valenca/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Luiz%20Valença-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/lulavalenca" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-lulavalenca-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+</p>
+
+---
+
+## 🎯 Sobre este repositório
+
+Este repositório foi criado para centralizar e organizar meus estudos de programação Python.
+
+Aqui mantenho exercícios, exemplos de código, conteúdos de cursos, desafios de programação e projetos desenvolvidos durante minha evolução como desenvolvedor.
+
+O objetivo é construir uma biblioteca pessoal de consulta, registrar minha evolução técnica e desenvolver boas práticas de programação.
+
+## 📚 Conteúdo de estudos
+
+Os conteúdos estão organizados por assuntos e cursos.
+
+| Categoria | Conteúdo |
+|---|---|
+| Fundamentos Python | Variáveis, tipos de dados e operadores |
+| Estruturas condicionais | if, elif e else |
+| Estruturas de repetição | for, while, break e continue |
+| Estruturas de dados | Listas, tuplas, conjuntos e dicionários |
+| Funções | Parâmetros, argumentos e retorno |
+| Programação Orientada a Objetos | Classes, objetos, herança e encapsulamento |
+| Exercícios | Desafios e atividades práticas |
+| Cursos | Materiais e exercícios de cursos de programação |
+| Projetos | Aplicações desenvolvidas durante os estudos |
+
+## 🎓 Cursos e trilhas de aprendizagem
+
+### DIO — Trilha Python
+
+Estudos realizados na trilha Python da Digital Innovation One.
+
+Conteúdos:
+- Fundamentos da linguagem Python.
+- Estruturas de dados.
+- Programação Orientada a Objetos.
+- Desafios práticos de programação.
+
+### Curso Python Básico e Avançado
+
+Repositório de continuidade dos meus estudos, com aulas, exercícios complementares e exemplos desenvolvidos durante o curso.
+
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens e desenvolvimento
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Linguagens de programação">
+</p>
+
+### Frameworks e desenvolvimento Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flask" alt="Frameworks Python">
+</p>
+
+### Bancos de dados
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="Bancos de dados">
+</p>
+
+### DevOps e Cloud Computing
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,bash,aws,azure,grafana,jenkins" alt="DevOps e Cloud">
+</p>
+
+### Ferramentas de desenvolvimento
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Ferramentas">
+</p>
+
+*As tecnologias acima representam ferramentas de estudo e áreas de interesse, não necessariamente projetos já implementados neste repositório.*
+
+## 💻 Ambiente de desenvolvimento
+
+Meu ambiente de estudos utiliza:
+
+- Python 3.x
+- Visual Studio Code
+- Git e GitHub
+- Windows e WSL2 com Ubuntu
+- Ambientes virtuais Python (`venv`)
+- PowerShell e terminal Linux
+
+## 📂 Organização do repositório
+
+A organização está sendo aprimorada para facilitar a navegação e a consulta dos códigos.
+
+A estrutura seguirá uma separação entre:
+
+- Cursos e trilhas de aprendizagem.
+- Fundamentos e conceitos Python.
+- Exercícios e desafios.
+- Programação Orientada a Objetos.
+- Projetos práticos.
+- Materiais de referência.
+
+## 🚀 Objetivos de aprendizagem
+
+- Consolidar os fundamentos da linguagem Python.
+- Desenvolver raciocínio lógico e resolução de problemas.
+- Aprender programação orientada a objetos.
+- Desenvolver APIs utilizando Flask, Django e FastAPI.
+- Trabalhar com bancos de dados SQL.
+- Aprimorar conhecimentos em Git e GitHub.
+- Desenvolver projetos envolvendo Python e DevOps.
+- Construir um portfólio técnico para oportunidades profissionais.
+
+## 📈 Evolução contínua
+
+Este repositório está em constante desenvolvimento.
+
+Cada exercício, desafio e projeto representa uma etapa da minha evolução como desenvolvedor.
+
+**Aprender, praticar, documentar e melhorar continuamente.**
+
+---
+
+<p align="center">
+  Desenvolvido por <strong>Luiz Gonzaga de Melo Valença Filho</strong>
+</p>
+
+<p align="center">
+  ⭐ Obrigado por visitar meu repositório!
+</p>
